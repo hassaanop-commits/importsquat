@@ -147,6 +147,7 @@ def cmd_build(args) -> int:
 
     data = crawl(args.top, args.workers)
     raw = json.dumps(data, separators=(",", ":"), ensure_ascii=False).encode()
+    Path(args.output).parent.mkdir(parents=True, exist_ok=True)
     Path(args.output).write_bytes(gzip.compress(raw, 9, mtime=0) if args.output.endswith(".gz") else raw)
     print(json.dumps(data["meta"], indent=2))
     return 0
