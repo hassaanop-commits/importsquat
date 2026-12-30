@@ -1,0 +1,9 @@
+# generated from the import statements
+opencv-python==4.12.0.88
+jwt
+requests>=2.32
+pyyaml
+python-dotenv
+google-cloud-storage
+pillow
+sklearn
