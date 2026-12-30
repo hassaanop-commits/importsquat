@@ -109,7 +109,7 @@ upath                  -> universal-pathlib  (`pip install upath`: collision)
 pip install git+https://github.com/hassaanop-commits/importsquat
 ```
 
-Python 3.10+. No runtime dependencies. The index (61 KB, gzip) ships with the package.
+Python 3.10+. No runtime dependencies. The index (61 KB, gzip) ships with the package. It is built from PyPI by the [`Build index`](.github/workflows/build-index.yml) workflow, which runs `importsquat build-index`; trigger it manually to refresh the index.
 
 ## Usage
 
